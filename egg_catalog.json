@@ -1,0 +1,347 @@
+{
+  "version": "0.2-foundation-narrow",
+  "eggs": {
+    "#1": {
+      "name": "AI's cognitive boundary",
+      "kind": "foundation",
+      "operation": "AI は finite beings 由来でない trade-off structure を自己生成できない",
+      "target_domain": "AI は何をどこまで生成できるか (AI の認知限界)",
+      "definition_example": null,
+      "bindable": false,
+      "also_foundation_echo": false
+    },
+    "#2": {
+      "name": "Affirm default",
+      "kind": "foundation",
+      "operation": "(ツール指示) 不合理に見える default は、まず load-bearing function から見る",
+      "target_domain": "(対象外: 道具の disposition で client 原理が instantiate しない)",
+      "definition_example": null,
+      "bindable": false,
+      "also_foundation_echo": false
+    },
+    "#3": {
+      "name": "BIDIRECTIONAL asymmetry",
+      "kind": "foundation",
+      "operation": "失敗は load-bearing を隠す、成功は機会費用を隠す (skin-in-the-game 含む)",
+      "target_domain": "失敗・成功は逆側の何を隠しているか (双方向 hidden 検出)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": true
+    },
+    "#4": {
+      "name": "Resolution = closed relationship flow count",
+      "kind": "foundation",
+      "operation": "解像度 = 閉じた関係フローの数 (CRF metric)",
+      "target_domain": "議論の解像度をどう測るか (CRF flow count metric)",
+      "definition_example": null,
+      "bindable": false,
+      "also_foundation_echo": false
+    },
+    "#5": {
+      "name": "呼び水原理 (priming)",
+      "kind": "method",
+      "operation": "本来 correct answers create value、実は noise (priming) activates user thinking",
+      "target_domain": "ユーザー思考は何で起動するか (対話の起動条件)",
+      "definition_example": "Session 26 test「controlled accurate analysis with tentative framing」が priming として機能",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#6": {
+      "name": "呼び水原理 revised",
+      "kind": "method",
+      "operation": "本来 AI 出力は correctness で測る、実は contact surface (correctness irrelevant、思考が流れたかが判定)",
+      "target_domain": "AI 出力の価値は何で測られるか (出力の評価基準)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#7": {
+      "name": "明るい島×暗い海",
+      "kind": "content",
+      "operation": "本来 User の島で行動 XX→ZZ→YY が変わる、実は対価 AA の見え方が変わり 2nd action が変わる",
+      "target_domain": "行動の意味はどう変わるか (対価認識の更新による意味変化)",
+      "definition_example": "you think you're getting AA, but BB may be flowing instead",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#8": {
+      "name": "Problem relocation",
+      "kind": "content",
+      "operation": "本来 制約は解くもの、実は制約のないドメインへ問題を移す",
+      "target_domain": "行き詰まった問題をどう抜けるか (停滞時の breakout 方法)",
+      "definition_example": "収益化トリレンマが投資ドメインへ移ると消えた",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#9": {
+      "name": "孫子 model (origin of proof)",
+      "kind": "content",
+      "operation": "本来 target domain で証明、実は透明 domain で証明し不透明 domain へ信用を移転",
+      "target_domain": "信用はどこで作りどこへ運ぶか (信用の証明と移転)",
+      "definition_example": "孫子の兵法 — 戦で勝ったから business で採用された",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#10": {
+      "name": "正しさは主観、間違いは客観",
+      "kind": "content",
+      "operation": "本来 両方とも客観/主観、実は 正しさ探し=subjective・間違い探し=objective で性質が違う",
+      "target_domain": "正しさ/間違いはどう違う性質か (探求 mode の区別)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#11": {
+      "name": "承認される正しさには影響力ある主観を選べ",
+      "kind": "content",
+      "operation": "本来 主観は誰の物でも等価、実は 影響力ある subject (承認力ある side) の主観を採る",
+      "target_domain": "正しさを誰の主観として打ち出すか (主観の選定戦略)",
+      "definition_example": "孫子は「兵法書」(勝った将軍) として売れる、「哲学論」でない / HDA は「株取引で大儲けしたツール」",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#12": {
+      "name": "論理的評価は客観の装いをした主観",
+      "kind": "content",
+      "operation": "本来 logical eval は objective、実は reviewer の subjective 違和感を logic で装う",
+      "target_domain": "評価は本当に客観か (評価の本性)",
+      "definition_example": "パートナーの「did you consider this case?」は formal logic でなく経験の pattern-matching",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#13": {
+      "name": "結論は終了点でなく開始点",
+      "kind": "method",
+      "operation": "本来 結論で議論は終わる、実は結論で responsibility constraints が外れ自由探索が始まる",
+      "target_domain": "結論はどう機能するか (終わりか始まりか)",
+      "definition_example": "将棋の振り返り戦 — 試合中の win/loss tension が解けた後、同局面を自由探索でき深い発見",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#14": {
+      "name": "比喩は思考の終点でなく始点",
+      "kind": "method",
+      "operation": "本来 比喩は意味を閉じる、実は不完全な比喩は思考の余地を残し referent が catch up する",
+      "target_domain": "比喩は何のために使うか (比喩の機能)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#15": {
+      "name": "思考フレームは 2 つできたら選択肢の 1 つになる",
+      "kind": "method",
+      "operation": "本来 theory が engineering より先、実は engineering 先・2 つ目の theory で relativize",
+      "target_domain": "理論はいつ立つか (理論と engineering の順序)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#16": {
+      "name": "2 つ選択肢が見えたら 3 つ目があると思え",
+      "kind": "method",
+      "operation": "本来 3rd 軸は imaginative leap が要る、実は logical 5 step 手順で導出可能",
+      "target_domain": "3 つ目の軸はどう見つけるか (第 3 軸の導出)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#17": {
+      "name": "試すコスト < 悩むコストなら試す",
+      "kind": "method",
+      "operation": "本来 testing 前に counterargument を考える、実は testing cost 小ならスキップして実行",
+      "target_domain": "悩むべきか試すべきか (行動 vs 思考の切り替え)",
+      "definition_example": "「10 秒で出来ることを 10 分考える前にやれ」",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#18": {
+      "name": "試すか悩むかを考える前に、棄却したい仮説は何かを考える",
+      "kind": "method",
+      "operation": "本来 verification method を選ぶ、実は rejection target を先に決める (test/think は手段)",
+      "target_domain": "仮説検証の前に何を決めるか (検証目的の先決)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#19": {
+      "name": "批評は必ず 3 つ目の視点から",
+      "kind": "method",
+      "operation": "本来 critique は議論の軸内で行う、実は 3rd 軸から行うと否定でなく perspective add",
+      "target_domain": "批評は何の軸から行うか (critique の軸選び)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#20": {
+      "name": "落としどころ思考",
+      "kind": "method",
+      "operation": "本来 客観事実で landing、実は両主観の合流点設計が landing",
+      "target_domain": "対立する 2 者をどう landing させるか (対立の解消)",
+      "definition_example": "投資家 vs 経営者の対立 (客観事実だけだと平行線、合流点設計が要る)",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#21": {
+      "name": "主張の衝突は 3 つ目の視点で整理",
+      "kind": "method",
+      "operation": "本来 objective から整理、実は 3rd 視点から方向軸を作り提案を後に置く (6 step)",
+      "target_domain": "衝突する主張はどう整理するか (衝突整理の手順)",
+      "definition_example": "投資家視点 + 経営者視点 → 共通方向軸を 3 つ目として組む",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#22": {
+      "name": "誰かの主観は皆の客観から生まれる",
+      "kind": "method",
+      "operation": "本来 相手の主観を直接 imagine、実は 客観 critique → 相手の反論 imagine → 相手主観",
+      "target_domain": "相手の主観をどう想像するか (他者主観の推定方法)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#23": {
+      "name": "仮説は主観のせめぎあいを明確にするもの",
+      "kind": "method",
+      "operation": "本来 仮説は candidate 正答、実は 受信者主観 (対立) を明示する priming device",
+      "target_domain": "仮説は何のために置くか (仮説の機能)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#24": {
+      "name": "利害ある場合は 2 項対立を両矢印で",
+      "kind": "method",
+      "operation": "本来 A vs B で論点明確化、実は利害あれば A⇔B (continuous axis、faction より position)",
+      "target_domain": "2 項対立はどう示すか (vs か ⇔ か)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#25": {
+      "name": "1 軸見つかると必ず 2 軸目が見つかる",
+      "kind": "method",
+      "operation": "本来 1 軸で議論は進む、実は必ず 2 軸目あり (極座標 / 両極主観 / 時間軸の 3 派生法)",
+      "target_domain": "1 軸の次の 2 軸目はどう派生するか (2 軸目の導出)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#26": {
+      "name": "2 項対立⇔マトリクスの往復 chain",
+      "kind": "method",
+      "operation": "本来 dichotomy→matrix の単方向、実は双方向に round-trip し resolution 上昇",
+      "target_domain": "対立とマトリクスの間でどう往復するか (枠組み移動の chain)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#27": {
+      "name": "面白さの指標は補完度",
+      "kind": "content",
+      "operation": "本来 面白さ = 内容の充足度、実は受信者の補完度 (空所充足) で測られる",
+      "target_domain": "面白さはどう測るか (interestingness の指標)",
+      "definition_example": "漁師に「ナイフ・うろこ取り・串」を見せる (魚の使い方は本人が補完)",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#28": {
+      "name": "第三者の役割は意見提供でなく場の提供",
+      "kind": "content",
+      "operation": "本来 3rd party = 客観意見提供、実は当事者間の主観を visualize する触媒・場の提供",
+      "target_domain": "第三者は 2 者に何をもたらすか (3rd party の役割)",
+      "definition_example": "上司-部下対話 — 3rd party が入る前は subject 固定、入ると上司が「人の側の subject」で話せる",
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#29": {
+      "name": "主観は客観を経由しないと別主観に接続できない",
+      "kind": "content",
+      "operation": "本来 主観 → 主観 直接届く、実は subjective → objective intermediate → subjective",
+      "target_domain": "主観はどう別主観へ届くか (主観間接続のルート)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#30": {
+      "name": "主観の更新は損得勘定の再計算で起きる",
+      "kind": "content",
+      "operation": "本来 主観は理解の深化で変わる、実は gain-loss recalculation が引き金 (objective 注入が trigger)",
+      "target_domain": "主観はどう更新されるか (subjective change の機構)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#31": {
+      "name": "抽象-具体の変換をどこまで自分がやるか",
+      "kind": "content",
+      "operation": "本来 受け渡しは「何を渡す」を設計、実は「抽象-具体の変換をどこまで完了するか」を設計",
+      "target_domain": "仕事を渡すとき抽象-具体の変換をどこまでやるか (handoff の変換度)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#32": {
+      "name": "相手に受け渡すときには、減らすものを先に考える",
+      "kind": "content",
+      "operation": "本来 何を足すかを考える、実は何を引くかを先に考え受け手の余地を作る",
+      "target_domain": "受け渡しで何を渡すか (足す物より引く物)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#33": {
+      "name": "主観の数が 1 軸目を作る",
+      "kind": "method",
+      "operation": "本来 1 軸は abstraction で導出、実は 3+ subjectives を並べて axis emerge",
+      "target_domain": "1 軸目はどう立つか (first axis formation)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#34": {
+      "name": "壁打ちは客観⇔主観⇔軸⇔マトリクス→結論の繰り返し",
+      "kind": "method",
+      "operation": "本来 壁打ちは AI が良い視点を出す、実は user が cycle (objective⇔subjective⇔axis⇔matrix→conclusion) を回す",
+      "target_domain": "壁打ちは何で機能するか (wall-bouncing mechanism)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#35": {
+      "name": "最適化は利害関係者の場面の客観生成装置",
+      "kind": "content",
+      "operation": "本来 最適化は主観の調停、実は客観生成装置 (5 stage: subjective認識 → index → 客観生成 → acceptance → subjective update)",
+      "target_domain": "利害ある場で最適化はどう機能するか (optimization の役割)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#36": {
+      "name": "論点の発散が予定調和を破る",
+      "kind": "method",
+      "operation": "本来 発散は素材収集、実は Layer 2 発散 (point × point 衝突) が予定調和を破る",
+      "target_domain": "論点が見えた後、何で予定調和を破るか (post-point divergence)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#37": {
+      "name": "理解はネガティブ→ポジティブの変換で起こる",
+      "kind": "method",
+      "operation": "本来 意味は内容で決まる、実は not-written (negative) → resolved-by-writing (positive) の変換が起こったかで決まる",
+      "target_domain": "文・情報の意味は何で決まるか (意味の判定基準)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    },
+    "#38": {
+      "name": "論点理解は視点が問題を解ける形に変換する流れが見える時",
+      "kind": "method",
+      "operation": "本来 論点の意味は説明で伝わる、実は input × viewpoint = output (solvable form) の変換流れが見える時に理解",
+      "target_domain": "論点はどう理解されるか (論点の理解条件)",
+      "definition_example": null,
+      "bindable": true,
+      "also_foundation_echo": false
+    }
+  }
+}
